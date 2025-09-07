@@ -1,0 +1,9 @@
+return {
+  "nvim-treesitter/nvim-treesitter",
+  build = ":TSUpdate",
+  opts = {
+    ensure_installed = { "lua", "vim", "bash", "json", "markdown", "python" },
+    highlight = { enable = true },
+  },
+}
+
